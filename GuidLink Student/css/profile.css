@@ -1,0 +1,276 @@
+/* Universal Box-Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fdf2f8;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    min-height: 100vh;
+}
+
+.dashboard-container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, #800020 0%, #d63384 100%);
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-header .university-logo {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.sidebar-header .university-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.sidebar-header h2 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.sidebar-header .campus-name {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+}
+
+.sidebar-nav li {
+    margin-bottom: 8px;
+}
+
+.sidebar-nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.sidebar-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar-nav a.active {
+    background-color: rgba(255, 255, 255, 0.25);
+    font-weight: 500;
+}
+
+.sidebar-nav a i {
+    width: 25px;
+    text-align: center;
+}
+
+/* Main Content Styles */
+.main-content {
+    flex-grow: 1;
+    padding: 25px;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* align top */
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-header h1 {
+    font-size: 2rem;
+    color: #800020;
+}
+
+.settings-toggle {
+    background: none;
+    border: none;
+    color: #800020;
+    font-size: 2rem; /* match h1 */
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: flex-start;
+    margin-top: 0.2rem; /* fine-tune vertical alignment */
+}
+
+/* Profile Section */
+.profile-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* Left Side: Info */
+.profile-info {
+    flex: 2;
+}
+
+.profile-info h2 {
+    font-size: 1.5rem;
+    color: #800020;
+    margin-bottom: 6px;
+}
+
+.profile-info p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    flex-direction: column; /* for account settings buttons */
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.action-btn i {
+    font-size: 1rem;
+}
+
+.action-btn.primary {
+    background: linear-gradient(135deg, #800020, #d63384);
+    color: white;
+}
+
+.action-btn.primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(128,0,32,0.3);
+}
+
+.action-btn.secondary {
+    background: white;
+    color: #800020;
+    border: 1px solid #800020;
+}
+
+.action-btn.secondary:hover {
+    background-color: #fce7f0;
+}
+
+/* Right Side: Profile Picture */
+.profile-pic-container {
+    flex: 0 0 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Make profile picture clickable */
+.profile-pic-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 50%;
+    display: inline-flex;
+}
+
+.profile-pic-btn:hover .profile-pic {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Account Settings */
+.account-settings {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.account-settings-title {
+    font-weight: 600;
+    color: #800020;
+    cursor: default;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+    
+    .main-content {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-section {
+        flex-direction: column;
+        gap: 15px;
+    }
+}

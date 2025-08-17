@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - GuideLink</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/book-appointment.css">
+</head>
+<body>
+  <div class="appointment-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="university-logo">
+          <img src="/image/meneses_logo.png" alt="Bulacan State University - Meneses Campus Logo">
+        </div>
+        <h2>GuideLink</h2>
+        <p class="campus-name">Student Portal</p>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="student-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+          <li><a href="book-appointment.html" class="active"><i class="fas fa-calendar-plus"></i> Book Appointment</a></li>
+          <li><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+          <li><a href="signin.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="main-header">
+        <h1>Book Appointment</h1>
+        <p>Fill out the form below to schedule your appointment.</p>
+      </header>
+
+      <section class="form-section">
+        <form class="appointment-form">
+
+          <!-- Name -->
+          <div class="form-group">
+            <label for="name"><i class="fas fa-user"></i> Full Name</label>
+            <input type="text" id="name" name="name" readonly required>
+          </div>
+
+          <!-- Email -->
+          <div class="form-group">
+            <label for="email"><i class="fas fa-envelope"></i> Email</label>
+            <input type="email" id="email" name="email" readonly required>
+          </div>
+
+          <!-- Appointment Type -->
+          <div class="form-group">
+            <label for="appointmentType"><i class="fas fa-list"></i> Appointment Type</label>
+            <select id="appointmentType" name="appointmentType" required>
+              <option value="">Select an option</option>
+              <option value="academic">Academic Consultation</option>
+              <option value="counseling">Counseling</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- Notes -->
+          <div class="form-group">
+            <label for="notes"><i class="fas fa-comment-alt"></i> Additional Notes</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Enter any additional details..."></textarea>
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-paper-plane"></i> Submit Appointment
+          </button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <!-- Firebase Script -->
+  <script type="module" src="/javascript/book-appointment.js"></script>
+</body>
+</html>

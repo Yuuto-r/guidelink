@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - GuideLink</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/student-dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="university-logo">
+                    <img src="/image/meneses_logo.png" alt="Bulacan State University - Meneses Campus Logo">
+                </div>
+                <h2>GuideLink</h2>
+                <p class="campus-name">Student Portal</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="book-appointment.html"><i class="fas fa-calendar-plus"></i> Book Appointment</a></li>
+                    <li><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+                    <li><a href="signin.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-left">
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, <span class="student-name">Student Name</span>!</p>
+                </div>
+            </header>
+
+            <section class="dashboard-overview">
+                <div class="card-grid">
+                    <div class="info-card">
+                        <div class="card-icon"><i class="fas fa-calendar-check"></i></div>
+                        <h3>Upcoming Appointment</h3>
+                        <p>No upcoming appointments.</p>
+                        <a href="book-appointment.html" class="card-link">Book New Appointment</a>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-icon"><i class="fas fa-bullhorn"></i></div>
+                        <h3>Announcements</h3>
+                        <p>No new announcements at this time.</p>
+                        <a href="#" class="card-link">View All Announcements</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="action-buttons">
+                    <a href="book-appointment.html" class="action-btn primary">
+                        <i class="fas fa-calendar-plus"></i> Book New Appointment
+                    </a>
+                    <a href="#" class="action-btn secondary">
+                        <i class="fas fa-question-circle"></i> Request Help
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="/javascript/student-dashboard.js"></script>
+</body>
+</html>

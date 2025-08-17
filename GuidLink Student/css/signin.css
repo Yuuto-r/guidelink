@@ -1,0 +1,470 @@
+/* Universal Box-Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fdf2f8 0%, #f8f9fa 100%); /* Soft, inviting gradient */
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px; /* Increased padding */
+}
+
+/* Sign-in Container */
+.signin-container {
+    display: flex;
+    max-width: 1050px; /* Slightly wider container */
+    width: 100%;
+    background: white;
+    border-radius: 25px; /* More rounded corners */
+    box-shadow: 0 15px 50px rgba(128, 0, 32, 0.2); /* Stronger, softer shadow */
+    overflow: hidden;
+}
+
+/* Sign-in Card (Left Side) */
+.signin-card {
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative; /* For potential background patterns */
+}
+
+/* Logo Section */
+.logo-section {
+    text-align: center;
+    margin-bottom: 45px; /* Increased margin */
+}
+
+.university-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px; /* Increased margin */
+}
+
+.university-logo img {
+    width: 90px; /* Larger logo */
+    height: 90px;
+    object-fit: contain;
+    border-radius: 10px; /* Slightly rounded corners */
+    background: transparent;
+    mix-blend-mode: multiply; /* Blends well with background */
+}
+
+.logo-section h1 {
+    font-size: 2.8rem; /* Larger, bolder title */
+    color: #800020;
+    margin-bottom: 8px;
+    font-weight: 800;
+    text-shadow: 2px 2px 5px rgba(128,0,32,0.35);
+}
+
+.logo-section p {
+    color: #d63384;
+    font-size: 1.2rem; /* Larger subtitle */
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-shadow: 1px 1px 4px rgba(128,0,32,0.25);
+}
+
+.campus {
+    color: #6c757d;
+    font-size: 0.95rem; /* Slightly larger */
+    font-weight: 500;
+}
+
+/* Form Toggle Buttons */
+.form-toggle {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px; /* Increased margin */
+    border-radius: 10px; /* More rounded */
+    overflow: hidden;
+    border: 1px solid #e9ecef;
+    background-color: #f0f0f0; /* Light grey background */
+}
+
+.form-toggle button {
+    flex: 1;
+    padding: 14px 25px; /* Increased padding */
+    border: none;
+    background-color: transparent; /* Transparent by default */
+    color: #6c757d;
+    font-size: 1.05rem; /* Slightly larger font */
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    outline: none; /* Remove outline on focus */
+}
+
+.form-toggle button.active {
+    background: linear-gradient(135deg, #800020, #d63384);
+    color: white;
+    box-shadow: 0 4px 12px rgba(128, 0, 32, 0.25); /* Stronger shadow */
+    transform: translateY(-2px); /* Subtle lift */
+}
+
+.form-toggle button:hover:not(.active) {
+    background-color: #e0e0e0; /* Darker grey on hover */
+    color: #495057;
+}
+
+/* Sign-in Forms */
+.signin-form {
+    width: 100%;
+    animation: fadeUp 0.6s ease-out forwards; /* Apply animation */
+}
+
+.signin-form.hidden {
+    display: none;
+}
+
+.signin-form h2 {
+    color: #800020;
+    margin-bottom: 12px;
+    font-weight: 700;
+    font-size: 1.8rem; /* Larger heading */
+    text-shadow: 2px 2px 4px rgba(128,0,32,0.2);
+}
+
+.subtitle {
+    color: #6c757d;
+    margin-bottom: 35px; /* Increased margin */
+    font-size: 1rem; /* Slightly larger */
+    font-weight: 500;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    margin-bottom: 28px; /* Increased margin */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px; /* Increased margin */
+    color: #4a4a4a;
+    font-weight: 600;
+    font-size: 1.05rem; /* Slightly larger label */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.03);
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 18px; /* Increased padding */
+    color: #800020;
+    z-index: 1;
+    font-size: 1.1rem; /* Larger icon */
+}
+
+.input-wrapper .toggle-password {
+    left: auto;
+    right: 18px; /* Increased padding */
+    cursor: pointer;
+    color: #6c757d;
+    transition: color 0.2s ease;
+}
+
+.input-wrapper .toggle-password:hover {
+    color: #d63384;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 16px 55px; /* Increased padding for icon space */
+    border: 1px solid #e0e0e0; /* Lighter border */
+    border-radius: 10px; /* More rounded */
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-wrapper input::placeholder {
+    color: #a0a0a0;
+}
+
+.input-wrapper input:focus {
+    outline: none;
+    border-color: #800020;
+    box-shadow: 0 0 0 4px rgba(128, 0, 32, 0.1); /* Focus ring */
+}
+
+/* Remove number field increment/decrement buttons */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type=number] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px; /* Increased margin */
+    font-size: 0.95rem; /* Slightly larger */
+    font-weight: 500;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.checkbox-container input {
+    margin-right: 10px; /* Increased margin */
+    width: 18px; /* Larger checkbox */
+    height: 18px;
+    accent-color: #800020; /* Custom checkbox color */
+}
+
+.forgot-link {
+    color: #800020;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+    color: #d63384;
+}
+
+.signin-btn {
+    width: 100%;
+    padding: 16px; /* Increased padding */
+    background: linear-gradient(135deg, #800020, #d63384);
+    color: white;
+    border: none;
+    border-radius: 10px; /* More rounded */
+    font-size: 1.15rem; /* Larger font */
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 25px; /* Increased margin */
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.25);
+    display: flex; /* For icon alignment */
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.signin-btn:hover {
+    transform: translateY(-3px); /* More pronounced lift */
+    box-shadow: 0 8px 20px rgba(128, 0, 32, 0.35); /* Stronger shadow */
+}
+
+.signin-btn.admin-btn { /* Specific style for admin button if needed */
+    background: linear-gradient(135deg, #5a0014, #a02562); /* Slightly different gradient for admin */
+}
+.signin-btn.admin-btn:hover {
+    box-shadow: 0 8px 20px rgba(90, 0, 20, 0.35);
+}
+
+.divider {
+    text-align: center;
+    margin: 35px 0; /* Increased margin */
+    position: relative;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #e9ecef;
+}
+
+.divider span {
+    background: white;
+    padding: 0 18px; /* Increased padding */
+    color: #6c757d;
+    font-size: 0.95rem; /* Slightly larger */
+    font-weight: 500;
+}
+
+.guest-option {
+    text-align: center;
+}
+
+.guest-option p {
+    color: #6c757d;
+    margin-bottom: 12px; /* Increased margin */
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.guest-btn {
+    display: inline-block;
+    color: #800020;
+    text-decoration: none;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(128,0,32,0.1);
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+    font-size: 1rem;
+}
+
+.guest-btn:hover {
+    text-decoration: underline;
+    color: #d63384;
+}
+
+.footer-links {
+    text-align: center;
+    margin-top: 40px; /* Increased margin */
+}
+
+.footer-links a {
+    color: #800020;
+    text-decoration: none;
+    margin: 0 12px; /* Increased margin */
+    font-size: 0.95rem; /* Slightly larger */
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(128,0,32,0.1);
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    color: #d63384;
+}
+
+/* Info Section (Right Side) */
+.info-section {
+    flex: 1;
+    background: linear-gradient(135deg, #800020, #d63384);
+    padding: 60px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center; /* Center content */
+}
+
+.info-section h2 {
+    font-size: 2.5rem; /* Larger heading */
+    margin-bottom: 25px; /* Increased margin */
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.35);
+}
+
+.info-section p {
+    margin-bottom: 35px; /* Increased margin */
+    line-height: 1.7;
+    opacity: 0.98; /* Less transparent */
+    font-weight: 500;
+    font-size: 1.1rem; /* Slightly larger */
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+.info-section ul {
+    list-style: none;
+    padding: 0;
+    text-align: left; /* Align list items left */
+    max-width: 300px; /* Constrain width */
+    margin: 0 auto; /* Center list */
+}
+
+.info-section li {
+    margin-bottom: 18px; /* Increased margin */
+    display: flex;
+    align-items: center;
+    font-weight: 500;
+    font-size: 1rem; /* Slightly larger */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.info-section li i {
+    margin-right: 12px; /* Increased margin */
+    color: #ffffff;
+    font-size: 1.2rem; /* Larger icon */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .signin-card, .info-section {
+        padding: 50px;
+    }
+    .logo-section h1 { font-size: 2.4rem; }
+    .logo-section p { font-size: 1.1rem; }
+    .signin-form h2 { font-size: 1.6rem; }
+    .info-section h2 { font-size: 2.2rem; }
+    .info-section p { font-size: 1rem; }
+}
+
+@media (max-width: 768px) {
+    .signin-container {
+        flex-direction: column;
+        border-radius: 15px;
+    }
+
+    .signin-card, .info-section {
+        padding: 40px;
+    }
+
+    .info-section {
+        order: -1; /* Info section appears above sign-in form on mobile */
+        border-radius: 15px 15px 0 0; /* Rounded top corners */
+    }
+    .signin-card {
+        border-radius: 0 0 15px 15px; /* Rounded bottom corners */
+    }
+
+    .logo-section { margin-bottom: 30px; }
+    .logo-section h1 { font-size: 2rem; }
+    .logo-section p { font-size: 1rem; }
+    .form-toggle { margin-bottom: 25px; }
+    .form-toggle button { padding: 12px 15px; font-size: 0.95rem; }
+    .signin-form h2 { font-size: 1.5rem; }
+    .subtitle { margin-bottom: 25px; font-size: 0.9rem; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { font-size: 0.95rem; margin-bottom: 8px; }
+    .input-wrapper input { padding: 14px 45px; }
+    .input-wrapper i { left: 15px; }
+    .input-wrapper .toggle-password { right: 15px; }
+    .form-options { margin-bottom: 25px; font-size: 0.85rem; }
+    .signin-btn { padding: 14px; font-size: 1rem; margin-bottom: 15px; }
+    .divider { margin: 25px 0; }
+    .guest-option p { font-size: 0.9rem; }
+    .footer-links { margin-top: 25px; }
+    .footer-links a { font-size: 0.85rem; margin: 0 8px; }
+    .info-section h2 { font-size: 1.8rem; margin-bottom: 20px; }
+    .info-section p { font-size: 0.95rem; margin-bottom: 25px; }
+    .info-section ul { max-width: none; }
+    .info-section li { font-size: 0.9rem; margin-bottom: 12px; }
+}
+
+@media (max-width: 480px) {
+    body { padding: 15px; }
+    .signin-card, .info-section { padding: 30px; }
+    .logo-section h1 { font-size: 1.8rem; }
+    .logo-section p { font-size: 0.9rem; }
+    .university-logo img { width: 70px; height: 70px; }
+    .form-toggle button { font-size: 0.9rem; padding: 10px 10px; }
+    .signin-form h2 { font-size: 1.3rem; }
+    .input-wrapper input { padding: 12px 40px; }
+    .signin-btn { font-size: 0.95rem; padding: 12px; }
+    .info-section h2 { font-size: 1.5rem; }
+}

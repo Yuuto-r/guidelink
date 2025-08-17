@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - GuideLink: Digital Intervention System</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/signin.css">
+    <script type="module" src="/javascript/signin.js"></script>
+</head>
+<body>
+    <div class="signin-container">
+        <div class="signin-card">
+            <div class="logo-section">
+                <div class="university-logo">
+                    <img src="/image/meneses_logo.png" alt="Bulacan State University - Meneses Campus Logo">
+                </div>
+                <h1>GuideLink</h1>
+                <p>Digital Intervention System</p>
+                <p class="campus">Bulacan State University - Meneses Campus</p>
+            </div>
+
+            <div class="form-toggle">
+                <button id="showStudentForm" class="active">Student Sign In</button>
+                <button id="showAdminForm">Admin Sign In</button>
+            </div>
+
+            <!-- Student Sign In -->
+            <form class="signin-form" id="studentSigninForm">
+                <h2>Student Sign In</h2>
+                <p class="subtitle">Please sign in to access appointment scheduling</p>
+
+                <div class="form-group">
+                    <label for="studentId">Student ID</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="studentId" name="studentId" placeholder="Enter your Student ID" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="studentPassword">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="studentPassword" name="studentPassword" placeholder="Enter your password" required>
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="rememberMeStudent">
+                        <span class="checkmark"></span>
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="signin-btn">
+                    <i class="fas fa-sign-in-alt"></i> Sign In
+                </button>
+
+                <div class="divider">
+                    <span>or</span>
+                </div>
+
+                <div class="guest-option">
+                    <p>Don't have an account?</p>
+                    <a href="./register.html" class="guest-btn">
+                        <i class="fas fa-user-plus"></i> Register
+                    </a>
+                </div>
+            </form>
+
+            <!-- Admin Sign In -->
+            <form class="signin-form hidden" id="adminSigninForm">
+                <h2>Admin Sign In</h2>
+                <p class="subtitle">Please sign in to access the administration dashboard</p>
+
+                <div class="form-group">
+                    <label for="adminEmail">Admin Email</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user-shield"></i>
+                        <input type="text" id="adminEmail" name="adminEmail" placeholder="Enter your Email" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="adminPassword">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="adminPassword" name="adminPassword" placeholder="Enter your password" required>
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="rememberMeAdmin">
+                        <span class="checkmark"></span>
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="signin-btn admin-btn">
+                    <i class="fas fa-user-cog"></i> Admin Sign In
+                </button>
+            </form>
+
+            <div class="footer-links">
+                <a href="guidelink.html">Back to Home</a>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>Welcome to GuideLink</h2>
+            <p>Your gateway to professional guidance and counseling services at Bulacan State University - Meneses Campus.</p>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Secure student authentication</li>
+                <li><i class="fas fa-check-circle"></i> Professional counseling services</li>
+                <li><i class="fas fa-check-circle"></i> Confidential and supportive environment</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        // Toggle forms
+        document.getElementById('showStudentForm').addEventListener('click', function() {
+            document.getElementById('studentSigninForm').classList.remove('hidden');
+            document.getElementById('adminSigninForm').classList.add('hidden');
+            this.classList.add('active');
+            document.getElementById('showAdminForm').classList.remove('active');
+        });
+
+        document.getElementById('showAdminForm').addEventListener('click', function() {
+            document.getElementById('adminSigninForm').classList.remove('hidden');
+            document.getElementById('studentSigninForm').classList.add('hidden');
+            this.classList.add('active');
+            document.getElementById('showStudentForm').classList.remove('active');
+        });
+
+        // Admin login logic
+        document.getElementById('adminSigninForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // stop reload
+            const email = document.getElementById('adminEmail').value;
+            const password = document.getElementById('adminPassword').value;
+
+            // Fixed admin credentials
+            const adminEmail = "guidelink.bulsumeneses@gmail.com";
+            const adminPassword = "guidelinkmeneses160825";
+
+            if (email === adminEmail && password === adminPassword) {
+                alert("Admin login successful!");
+                window.location.href = "admin-dashboard.html"; // redirect
+            } else {
+                alert("Invalid Admin credentials!");
+            }
+        });
+    </script>
+</body>
+</html>

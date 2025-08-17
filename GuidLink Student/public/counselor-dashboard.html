@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counselor Dashboard - GuideLink</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/counselor-dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="university-logo">
+                    <img src="/image/meneses_logo.png" alt="Bulacan State University - Meneses Campus Logo">
+                </div>
+                <h2>GuideLink</h2>
+                <p class="campus-name">Counselor Portal</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-calendar-alt"></i> Appointments</a></li>
+                    <li><a href="#"><i class="fas fa-calendar"></i> Calendar</a></li>
+                    <li><a href="#"><i class="fas fa-user-circle"></i> Profile</a></li>
+                    <li><a href="signin.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-left">
+                    <h1>Pending Appointments</h1>
+                    <p>Manage student counseling requests</p>
+                </div>
+            </header>
+
+            <section class="appointment-requests">
+                <!-- Empty section - appointment cards will be loaded here -->
+            </section>
+
+            <section class="stats-section">
+                <h2>Overview</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon pending"><i class="fas fa-clock"></i></div>
+                        <h3>Pending</h3>
+                        <p>0 Requests</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon approved"><i class="fas fa-check-circle"></i></div>
+                        <h3>Approved</h3>
+                        <p>0 Appointments</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon completed"><i class="fas fa-calendar-check"></i></div>
+                        <h3>Completed</h3>
+                        <p>0 Sessions</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

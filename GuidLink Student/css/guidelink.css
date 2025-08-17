@@ -1,0 +1,667 @@
+/* Universal Box-Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: #333; /* Darker for better readability */
+    background-color: #fdf2f8; /* Soft pink background */
+    scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+}
+
+/* Reusable Container for Centering Content */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 25px; /* Slightly more padding */
+}
+
+/* Keyframe Animation for Fade-Up Effect */
+@keyframes fadeUp {
+    0% {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Header Section */
+.header {
+    background: linear-gradient(135deg, #800020 0%, #d63384 100%); /* Deep maroon to vibrant pink */
+    color: white;
+    padding: 30px 0; /* Increased padding */
+    box-shadow: 0 4px 12px rgba(128, 0, 32, 0.2); /* Stronger, softer shadow */
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Increased gap */
+}
+
+.university-logo {
+    width: 80px; /* Slightly larger logo */
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.1); /* Subtle background for logo */
+    border-radius: 50%; /* Circular logo container */
+    padding: 5px;
+}
+.university-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.header-text h1 {
+    font-size: 2.6rem; /* Larger heading */
+    font-weight: 700;
+    margin-bottom: 8px; /* Increased margin */
+    letter-spacing: -0.03em; /* Tighter letter spacing */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3); /* More pronounced shadow */
+}
+
+.header-text p {
+    font-size: 1.25rem; /* Larger subheading */
+    font-weight: 500;
+    opacity: 0.98; /* Slightly less transparent */
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+/* Navigation Bar */
+.nav {
+    background: #ffffff;
+    padding: 18px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Stronger shadow */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eee; /* Subtle border */
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Increased gap */
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #495057;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    padding: 12px 22px; /* Increased padding */
+    border-radius: 30px; /* More rounded pills */
+    font-size: 1rem; /* Slightly larger font */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05); /* Softer shadow */
+    display: flex; /* For icon alignment */
+    align-items: center;
+    gap: 8px; /* Space between icon and text */
+}
+
+.nav a:hover,
+.nav a.active { /* Added active state */
+    color: #800020;
+    background: #fce7f0; /* Lighter pink on hover/active */
+    transform: translateY(-2px); /* More pronounced lift */
+    box-shadow: 0 4px 10px rgba(128,0,32,0.1); /* Subtle shadow on hover */
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, rgba(128, 0, 32, 0.9), rgba(214, 51, 132, 0.9)), /* Darker overlay */
+                url('https://placehold.co/1920x600/fdf2f8/fdf2f8') center/cover no-repeat; /* Placeholder image */
+    color: white;
+    padding: 100px 0; /* Increased padding */
+    text-align: center;
+    position: relative;
+    overflow: hidden; /* Ensure image doesn't spill */
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    /* Removed img tag from HTML, using background-image for better control */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    animation: fadeUp 1s ease-out forwards; /* Apply animation */
+}
+
+.hero h2 {
+    font-size: 3rem; /* Larger, more impactful heading */
+    font-weight: 700;
+    margin-bottom: 25px; /* Increased margin */
+    letter-spacing: -0.02em;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.4); /* Stronger shadow */
+}
+
+.hero p {
+    font-size: 1.3rem; /* Larger paragraph */
+    max-width: 700px; /* Wider text block */
+    margin: 0 auto 40px; /* Increased margin */
+    line-height: 1.7;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.cta-button {
+    display: inline-block;
+    background: #ffffff;
+    color: #800020;
+    padding: 16px 38px; /* Larger button */
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem; /* Larger font */
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2); /* Stronger shadow */
+    border: 2px solid transparent; /* For hover effect */
+}
+
+.cta-button:hover {
+    transform: translateY(-4px); /* More pronounced lift */
+    box-shadow: 0 8px 25px rgba(128,0,32,0.35); /* Even stronger shadow */
+    border-color: #800020; /* Border on hover */
+}
+
+/* Section Titles & Subtitles */
+.section-title {
+    text-align: center;
+    font-size: 2.8rem; /* Larger title */
+    color: #800020;
+    margin-bottom: 20px; /* Increased margin */
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(128,0,32,0.25);
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.section-title::after { /* Underline effect */
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #d63384, #800020);
+    border-radius: 2px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.2rem; /* Larger subtitle */
+    color: #6c757d;
+    margin-bottom: 60px; /* Increased margin */
+    max-width: 700px; /* Wider text block */
+    margin-left: auto;
+    margin-right: auto;
+    font-weight: 500;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+/* Services Section */
+.services {
+    padding: 80px 0; /* Increased padding */
+    background: #ffffff;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Slightly larger min-width */
+    gap: 30px; /* Increased gap */
+    margin-top: 50px; /* Increased margin */
+}
+
+.service-card {
+    background: linear-gradient(145deg, #ffffff, #f9eaf1);
+    padding: 40px 35px; /* Increased padding */
+    border-radius: 20px; /* More rounded corners */
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Stronger shadow */
+    transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before { /* Decorative overlay on hover */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(128, 0, 32, 0.05);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.4s ease;
+    z-index: 0;
+}
+
+.service-card:hover::before {
+    transform: scaleY(1);
+}
+
+.service-card:hover {
+    transform: translateY(-10px) scale(1.03); /* More pronounced lift and scale */
+    box-shadow: 0 15px 30px rgba(128,0,32,0.25); /* Even stronger shadow */
+    background: linear-gradient(145deg, #fce7f0, #ffd6e1);
+}
+
+.service-icon {
+    width: 80px; /* Larger icon */
+    height: 80px;
+    background: linear-gradient(135deg, #d63384, #800020);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 30px; /* Increased margin */
+    color: white;
+    font-size: 2.2rem; /* Larger icon font */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.service-card:hover .service-icon {
+    transform: rotate(15deg) scale(1.15); /* More pronounced rotation and scale */
+    box-shadow: 0 8px 20px rgba(128,0,32,0.3);
+}
+
+.service-card h3 {
+    font-size: 1.4rem; /* Larger heading */
+    margin-bottom: 15px; /* Increased margin */
+    color: #800020;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 1;
+}
+
+.service-card p {
+    color: #555; /* Slightly darker for better contrast */
+    line-height: 1.7;
+    font-size: 1rem; /* Slightly larger font */
+    position: relative;
+    z-index: 1;
+}
+
+/* Team Section */
+.team {
+    padding: 80px 0;
+    background: #fdf2f8;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); /* Slightly larger min-width */
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.team-card {
+    background: #ffffff;
+    border-radius: 20px; /* More rounded corners */
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Stronger shadow */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: none;
+}
+
+.team-card:hover {
+    transform: translateY(-10px) scale(1.02); /* More pronounced lift */
+    box-shadow: 0 15px 35px rgba(128, 0, 32, 0.25); /* Even stronger shadow */
+}
+
+.team-image {
+    height: 260px; /* Taller image */
+    overflow: hidden;
+    border-bottom: 3px solid #fdf2f8; /* Thicker border */
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-image img {
+    transform: scale(1.12); /* More pronounced zoom */
+}
+
+.team-info {
+    padding: 30px; /* Increased padding */
+    text-align: center;
+}
+
+.team-info h3 {
+    font-size: 1.35rem; /* Larger heading */
+    color: #800020;
+    margin-bottom: 8px; /* Increased margin */
+    font-weight: 700;
+}
+
+.team-info .position {
+    color: #6c757d;
+    font-style: italic;
+    margin-bottom: 10px; /* Increased margin */
+    font-size: 1rem; /* Slightly larger font */
+}
+
+.team-info .credentials {
+    font-size: 0.9rem; /* Slightly larger font */
+    color: #868e96;
+    margin-bottom: 15px; /* Increased margin */
+}
+
+.team-info .contact-info p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.team-info .contact-info i {
+    color: #d63384;
+}
+
+/* Contact Section (similar styling to services/team for consistency) */
+.contact-section {
+    padding: 80px 0;
+    background: #fdf2f8;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px; /* Consistent gap */
+    margin-top: 50px;
+}
+
+.contact-card {
+    background: linear-gradient(145deg, #ffffff, #f9eaf1);
+    padding: 35px 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.4s ease;
+    border: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-card::before { /* Decorative overlay on hover */
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(128, 0, 32, 0.05);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 0.4s ease;
+    z-index: 0;
+}
+
+.contact-card:hover::before {
+    transform: scaleY(1);
+}
+
+.contact-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(128, 0, 32, 0.2);
+    background: linear-gradient(145deg, #fce7f0, #ffd6e1);
+}
+
+.contact-icon {
+    width: 75px; /* Consistent icon size */
+    height: 75px;
+    background: linear-gradient(135deg, #d63384, #800020);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px; /* Consistent margin */
+    color: white;
+    font-size: 1.8rem; /* Larger icon font */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-card:hover .contact-icon {
+    transform: rotate(10deg) scale(1.1);
+    box-shadow: 0 6px 15px rgba(128,0,32,0.2);
+}
+
+.contact-card h3 {
+    color: #800020;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.08);
+    position: relative;
+    z-index: 1;
+}
+
+.contact-card p {
+    color: #555;
+    line-height: 1.7;
+    font-size: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* Appointment Section */
+.appointment {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.appointment-form {
+    max-width: 600px; /* Slightly wider form */
+    margin: 0 auto;
+    background: #fdf2f8;
+    padding: 40px; /* Increased padding */
+    border-radius: 15px; /* More rounded corners */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1); /* Stronger shadow */
+    border: 1px solid #fce7f0; /* Subtle border */
+}
+
+.form-group {
+    margin-bottom: 25px; /* Increased margin */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px; /* Increased margin */
+    font-weight: 600;
+    color: #4a4a4a;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.03);
+    font-size: 1.05rem; /* Slightly larger label font */
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 18px; /* Increased padding */
+    border: 1px solid #e0e0e0; /* Lighter border */
+    border-radius: 10px; /* More rounded corners */
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #800020;
+    box-shadow: 0 0 0 4px rgba(128, 0, 32, 0.1); /* Focus ring */
+}
+
+.form-group textarea {
+    height: 140px; /* Taller textarea */
+    resize: vertical;
+}
+
+.submit-btn {
+    background: linear-gradient(135deg, #800020, #d63384);
+    color: white;
+    padding: 16px 45px; /* Larger button */
+    border: none;
+    border-radius: 35px; /* More rounded */
+    font-size: 1.15rem; /* Larger font */
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.25);
+    display: flex; /* For icon alignment */
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px); /* More pronounced lift */
+    box-shadow: 0 6px 20px rgba(128, 0, 32, 0.3); /* Stronger shadow */
+}
+
+/* Footer Section */
+.footer {
+    background: #2c3034; /* Slightly darker footer */
+    color: white;
+    padding: 50px 0 25px; /* Increased padding */
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* Adjusted min-width */
+    gap: 40px;
+    margin-bottom: 40px; /* Increased margin */
+}
+
+.footer h3 {
+    color: #f8f9fa;
+    margin-bottom: 20px; /* Increased margin */
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.footer p, .footer a {
+    color: #c0c5cb; /* Lighter text for better contrast */
+    text-decoration: none;
+    line-height: 1.9; /* Increased line height */
+    font-size: 0.95rem; /* Slightly larger font */
+}
+
+.footer a:hover {
+    color: #d63384;
+    text-decoration: underline; /* Underline on hover */
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 25px; /* Increased padding */
+    border-top: 1px solid #40454a; /* Slightly darker border */
+    color: #a0a5ac; /* Lighter copyright text */
+    font-size: 0.9rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+    .header-text h1 { font-size: 2.2rem; }
+    .header-text p { font-size: 1.1rem; }
+    .hero h2 { font-size: 2.8rem; }
+    .hero p { font-size: 1.2rem; }
+    .section-title { font-size: 2.4rem; }
+    .section-subtitle { font-size: 1.1rem; }
+    .services-grid, .team-grid, .contact-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+    .service-card, .team-card, .contact-card {
+        padding: 30px;
+    }
+    .appointment-form { padding: 30px; }
+}
+
+@media (max-width: 768px) {
+    .header-content { flex-direction: column; text-align: center; gap: 15px; }
+    .university-logo { margin-bottom: 10px; }
+    .header-text h1 { font-size: 2rem; }
+    .header-text p { font-size: 1rem; }
+    .nav ul { flex-direction: column; gap: 12px; }
+    .nav a { padding: 10px 18px; font-size: 0.9rem; }
+    .hero { padding: 80px 0; }
+    .hero h2 { font-size: 2.2rem; }
+    .hero p { font-size: 1.1rem; }
+    .cta-button { padding: 12px 28px; font-size: 1rem; }
+    .section-title { font-size: 2rem; margin-bottom: 15px; }
+    .section-subtitle { font-size: 1rem; margin-bottom: 40px; }
+    .services, .team, .appointment, .contact-section { padding: 60px 0; }
+    .service-card, .team-card, .contact-card { border-radius: 15px; }
+    .team-image { height: 220px; }
+    .appointment-form { padding: 25px; border-radius: 12px; }
+    .form-group label { font-size: 1rem; margin-bottom: 6px; }
+    .form-group input, .form-group select, .form-group textarea { padding: 10px 12px; }
+    .submit-btn { padding: 14px 30px; font-size: 1rem; }
+    .footer-content { grid-template-columns: 1fr; gap: 30px; }
+    .footer h3 { margin-bottom: 10px; }
+}
+
+@media (max-width: 480px) {
+    .container { padding: 0 15px; }
+    .header-text h1 { font-size: 1.75rem; }
+    .header-text p { font-size: 0.9rem; }
+    .hero h2 { font-size: 1.8rem; }
+    .hero p { font-size: 1rem; }
+    .section-title { font-size: 1.75rem; }
+    .section-subtitle { font-size: 0.9rem; }
+    .services-grid, .team-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .service-card, .team-card, .contact-card { padding: 25px; }
+    .team-image { height: 200px; }
+    .appointment-form { padding: 20px; }
+    .submit-btn { font-size: 0.95rem; padding: 12px 25px; }
+}
+
+/* Remove spinner for number inputs */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none !important;
+    margin: 0 !important;
+}
+input[type=number] {
+    -moz-appearance: textfield !important;
+    appearance: textfield !important;
+}

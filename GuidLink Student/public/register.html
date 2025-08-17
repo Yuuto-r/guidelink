@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - GuideLink</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/register.css">
+
+   <script src="https://www.gstatic.com/firebasejs/9.1.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.1.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.1.0/firebase-database-compat.js"></script>
+    <script src="/javascript/register.js"></script>
+
+</head>
+<body>
+    <div class="signin-container">
+        <div class="signin-card">
+            <form class="signin-form" id="registerForm">
+                <h2>Create Account</h2>
+                <p class="subtitle">Fill in your details to register</p>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="fullname" placeholder="Enter your full name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="student_id">Student ID</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-id-card"></i>
+                        <input type="text" id="student_id" placeholder="Enter your Student Number" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Course & Section</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-graduation-cap"></i>
+                        <input type="text" id="course" placeholder="Enter your course & section" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                        <i class="fas fa-eye toggle-password" onclick="togglePassword()"></i>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm_password">Confirm Password</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="confirm_password" placeholder="Confirm your password" required>
+                        <i class="fas fa-eye toggle-password" onclick="togglePassword()"></i>
+                    </div>
+                </div>
+
+                <button type="submit" class="signin-btn">
+                    <i class="fas fa-user-plus"></i> Register
+                </button>
+
+                <div class="divider"><span><br>or</span></div>
+
+                <div class="guest-option">
+                    <p>Already have an account?</p>
+                    <a href="signin.html" class="guest-btn">
+                        <i class="fas fa-sign-in-alt"></i> Sign In
+                    </a>
+                </div>
+
+                <p id="message" style="margin-top:10px;"></p>
+
+                <div class="footer-links">
+                    <a href="guidelink.html">Back to Home</a>
+                    <a href="forgot-password.html">Forgot Password?</a>
+                </div>
+            </form>
+        </div>
+
+        <div class="info-section">
+            <h2>Welcome to GuideLink</h2>
+            <p>Your gateway to professional guidance and counseling services at Bulacan State University - Meneses Campus.</p>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Secure student authentication</li>
+                <li><i class="fas fa-check-circle"></i> Professional counseling services</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

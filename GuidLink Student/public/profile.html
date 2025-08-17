@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - GuideLink</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/profile.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="university-logo">
+                    <img src="/image/meneses_logo.png" alt="Bulacan State University - Meneses Campus Logo">
+                </div>
+                <h2>GuideLink</h2>
+                <p class="campus-name">Student Portal</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="student-dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="book-appointment.html"><i class="fas fa-calendar-plus"></i> Book Appointment</a></li>
+                    <li><a href="profile.html" class="active"><i class="fas fa-user-circle"></i> Profile</a></li>
+                    <li><a href="signin.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-left">
+                    <h1>Profile</h1>
+                    <p class="profile-description">Manage your account information.</p>
+                </div>
+                <button id="toggleSettings" class="settings-toggle">
+                    <i class="fas fa-cog"></i>
+                </button>
+            </header>
+
+            <!-- Profile Section -->
+            <section class="profile-section">
+                <!-- Left Side: Info -->
+                <div class="profile-info">
+                    <h2 id="studentName">Student Name</h2>
+                    <p id="studentID">Student ID: 123456</p>
+                    <p id="studentEmail">student@email.com</p>
+
+                    <!-- Account Settings (hidden by default) -->
+                    <div class="account-settings" id="accountSettings">
+                        <p class="account-settings-title">Account Settings</p>
+                        <button class="action-btn secondary settings-btn"><i class="fas fa-key"></i> Change Password</button>
+                        <button class="action-btn secondary settings-btn"><i class="fas fa-envelope"></i> Change Email</button>
+                        <button class="action-btn secondary settings-btn"><i class="fas fa-phone"></i> Change Phone Number</button>
+                    </div>
+                </div>
+
+                <!-- Right Side: Profile Picture -->
+                <div class="profile-pic-container">
+                    <button class="profile-pic-btn" id="profilePicBtn">
+                        <img src="/image/default-profile-picture.png" alt="Profile Picture" class="profile-pic" id="profilePic">
+                    </button>
+                    <!-- Hidden file input for changing profile picture -->
+                    <input type="file" id="profilePicInput" accept="image/*" style="display: none;">
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Separate JS -->
+    <script type="module" src="/javascript/profile.js"></script>
+    <script type="module" src="/javascript/changeprofilepic.js"></script>
+
+</body>
+</html>
